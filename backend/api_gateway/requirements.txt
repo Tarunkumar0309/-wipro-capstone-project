@@ -1,0 +1,7 @@
+flask
+flask_sqlalchemy
+flask_jwt_extended
+werkzeug
+python-dotenv
+flask_cors
+requests
